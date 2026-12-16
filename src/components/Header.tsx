@@ -11,7 +11,7 @@ interface HeaderProps {
 }
 
 const TABS: { id: TabId; label: string; shortLabel: string }[] = [
-  { id: 'overview', label: 'Overview & Prep', shortLabel: 'Overview' },
+  { id: 'overview', label: 'Overview', shortLabel: 'Overview' },
   { id: 'itinerary', label: 'Day-by-Day', shortLabel: 'Day-by-Day' },
   { id: 'trackers', label: 'Trackers & Links', shortLabel: 'Trackers & Links' },
 ];

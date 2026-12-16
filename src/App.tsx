@@ -5,7 +5,7 @@ import { HeroBanner } from './components/HeroBanner';
 import { OverviewTab } from './components/OverviewTab';
 import { ItineraryTab } from './components/ItineraryTab';
 import { TrackersTab } from './components/TrackersTab';
-import { BlockStatus, ItineraryBlock, PrepItem, SavedLink } from './types/trip';
+import { BlockStatus, ItineraryBlock, SavedLink } from './types/trip';
 
 interface Toast {
   id: number;
@@ -27,36 +27,6 @@ export function App() {
     },
     []
   );
-
-  const prepDone = state.prepItems.filter((p) => p.status === 'Done').length;
-
-  const handleTogglePrep = (id: string) => {
-    setState((prev) => ({
-      ...prev,
-      prepItems: prev.prepItems.map((p) =>
-        p.id === id ? { ...p, status: p.status === 'Done' ? 'Todo' : 'Done' } : p
-      ),
-    }));
-    showToast('Checklist updated');
-  };
-
-  const handleSavePrep = (item: PrepItem, isNew: boolean) => {
-    setState((prev) => ({
-      ...prev,
-      prepItems: isNew
-        ? [...prev.prepItems, item]
-        : prev.prepItems.map((p) => (p.id === item.id ? item : p)),
-    }));
-    showToast(isNew ? 'Prep item added' : 'Prep item updated');
-  };
-
-  const handleDeletePrep = (id: string) => {
-    setState((prev) => ({
-      ...prev,
-      prepItems: prev.prepItems.filter((p) => p.id !== id),
-    }));
-    showToast('Prep item removed');
-  };
 
   const handleUpdateBlockStatus = (
     dayNum: number,
@@ -176,22 +146,21 @@ export function App() {
 
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
         <HeroBanner
-          prepDone={prepDone}
-          prepTotal={state.prepItems.length}
           totalDays={state.days.length}
           crewCount={state.crew.length}
         />
 
         {state.activeTab === 'overview' && (
           <OverviewTab
-            prepItems={state.prepItems}
+            days={state.days}
             crew={state.crew}
             groupBookings={state.groupBookings}
-            onTogglePrep={handleTogglePrep}
-            onSavePrep={handleSavePrep}
-            onDeletePrep={handleDeletePrep}
-            onGoToItinerary={() =>
-              setState((prev) => ({ ...prev, activeTab: 'itinerary' }))
+            onGoToItinerary={(dayNum) =>
+              setState((prev) => ({
+                ...prev,
+                activeTab: 'itinerary',
+                selectedDay: dayNum ?? prev.selectedDay,
+              }))
             }
           />
         )}

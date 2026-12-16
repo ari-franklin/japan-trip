@@ -1,13 +1,9 @@
 interface HeroBannerProps {
-  prepDone: number;
-  prepTotal: number;
   totalDays: number;
   crewCount: number;
 }
 
 export function HeroBanner({
-  prepDone,
-  prepTotal,
   totalDays,
   crewCount,
 }: HeroBannerProps) {
@@ -37,12 +33,6 @@ export function HeroBanner({
             <div className="bg-white/15 backdrop-blur rounded-xl px-3.5 py-2 text-white text-center">
               <div className="text-xs text-slate-200">Trip Length</div>
               <div className="text-base font-bold">{totalDays} Days</div>
-            </div>
-            <div className="bg-white/15 backdrop-blur rounded-xl px-3.5 py-2 text-white text-center">
-              <div className="text-xs text-slate-200">Prep Done</div>
-              <div className="text-base font-bold">
-                {prepDone}/{prepTotal}
-              </div>
             </div>
           </div>
         </div>
