@@ -162,10 +162,10 @@ export const DEFAULT_TRIP_STATE: TripState = {
     {
       dayNum: 2,
       date: 'Mon, Jan 25',
-      title: 'Yoyogi Workout + Sauna Dojo + Go-Karts + Whisky',
+      title: 'Workout + Sauna + Go Karts + Whisky Tasting + Conveyor Belt Sushi',
       location: 'Hatsudai / Yoyogi / Shibuya',
       summary:
-        "Big Tokyo action day: 8 AM relay workout, men's sauna, Street Kart convoy, conveyor sushi, and guided whisky tasting.",
+        "Big Tokyo action day: ~9 AM relay workout, men's sauna, Street Kart convoy, guided whisky tasting, and late-evening conveyor belt sushi.",
       blocks: [
         {
           id: 'd2-b1',
@@ -178,10 +178,10 @@ export const DEFAULT_TRIP_STATE: TripState = {
         },
         {
           id: 'd2-b2',
-          time: '8:00 AM',
+          time: '~9:00 AM',
           title: 'Relay Workout at Yoyogi Park (Oda Park)',
           details:
-            '1.5 km warm-up jog from Hatsudai Airbnb to Yoyogi Park. Teams, stakes, and a relay on the lawns.',
+            'No required time—aim for around 9 AM. 1.5 km warm-up jog from Hatsudai Airbnb to Oda Park on the south side of Yoyogi Park. Teams, stakes, and a relay on the lawns.',
           status: 'Planned',
           note: '',
         },
@@ -199,7 +199,7 @@ export const DEFAULT_TRIP_STATE: TripState = {
           time: 'Midday',
           title: 'Drop gym clothes at Airbnb + Casual Ramen Lunch',
           details:
-            'Split into groups of 2–3 for counter seating. Ticket machine at door, slurping encouraged, bring yen cash.',
+            'Split into groups of 2–3 for counter seating. Ticket machine at door, slurping encouraged, bring yen cash. Option: Tokyo Ramen Street (https://www.tokyoeki-1bangai.co.jp/street/ramen/en/).',
           status: 'Planned',
           note: '',
         },
@@ -208,26 +208,26 @@ export const DEFAULT_TRIP_STATE: TripState = {
           time: '2:30 PM',
           title: 'Street Kart Shibuya Annex (H2-S Route)',
           details:
-            'Check in 2:30 PM, 1-hr drive at 3:00 PM (Dogenzaka, Shibuya Scramble, Omotesando, Harajuku). MUST bring: Passport, US license, International Driving Permit, closed shoes.',
+            'Location: THE CITY Shibuya, 2F, 10-11 Maruyamacho (30-min walk from Airbnb or 5 min from Shinsen Station). Check in 2:30 PM, 1-hr drive at 3:00 PM (Dogenzaka, Shibuya Scramble, Omotesando, Harajuku). MUST bring: Passport, US license, International Driving Permit, closed shoes.',
           status: 'Booked',
           note: '',
         },
         {
           id: 'd2-b6',
-          time: '5:15 PM',
-          title: 'Heiroku Sushi Omotesando (Conveyor Belt)',
-          details:
-            'Fuel up before whisky tasting. Backups: Tenkazushi, Gansozushi, Uobei, Uogashi Nihon-Ichi.',
-          status: 'Planned',
-          note: '',
-        },
-        {
-          id: 'd2-b7',
           time: '7:00 PM',
           title: 'Omoide Journey Japanese Whisky Tasting',
           details:
             'Leave Airbnb by 6:15 PM (20–25 min walk). Meet at Starbucks at Yoyogi-Uehara Station (3-8-5 Nishihara). ~10 pours + snacks.',
           status: 'Booked',
+          note: '',
+        },
+        {
+          id: 'd2-b7',
+          time: 'Late Evening (after ~9:00 PM)',
+          title: 'Heiroku Sushi Omotesando (Conveyor Belt)',
+          details:
+            'Post-whisky kaiten-zushi. Backups: Uogashi Nihon-Ichi (best late option, open until 11 PM Mon), Ichiban (Shimbashi), Tenkazushi, Uobei. Note: Dogenzaka Gansozushi is listed closed.',
+          status: 'Planned',
           note: '',
         },
         {
@@ -244,17 +244,17 @@ export const DEFAULT_TRIP_STATE: TripState = {
     {
       dayNum: 3,
       date: 'Tue, Jan 26',
-      title: 'Imperial Palace 10K + Thermae-Yu + Jazz Kissa + Omakase',
-      location: 'Chiyoda / Shinjuku / Yotsuya / Aoyama',
+      title: 'Temple Morning + Thermae-Yu + Omakase',
+      location: 'Chiyoda / Shinjuku / Aoyama',
       summary:
-        'Counterclockwise Palace run, mega-onsen soak, soba, silent vinyl listening, sunset skyline, and 2-Michelin-star sushi.',
+        'Early temple morning practice with our hosts, Thermae-Yu soak, flexible lunch & city wandering, sunset skyline, and 2-Michelin-star sushi.',
       blocks: [
         {
           id: 'd3-b1',
-          time: 'Morning',
-          title: '5K / 10K Imperial Palace Loop',
+          time: '6:30–7:30 AM',
+          title: 'Temple Morning Practice with Our Hosts',
           details:
-            'Ride LUUP scooters (~25–30 min, bring gloves!) or take Keio/Toei Shinjuku/Yurakucho train to Sakuradamon Station (~¥300). Run counterclockwise.',
+            '6:30 AM sutra chanting • 6:45 AM Zen meditation • 7:00 AM traditional rice porridge breakfast • 7:30 AM matcha tea. Wear comfortable clothes and clean socks (shoes off at temples); cushions/chairs available; sutra copying (shakyo) available anytime.',
           status: 'Planned',
           note: '',
         },
@@ -270,32 +270,23 @@ export const DEFAULT_TRIP_STATE: TripState = {
         {
           id: 'd3-b3',
           time: 'Lunch',
-          title: 'Maruya Neighborhood Soba',
+          title: 'Maruya Neighborhood Soba (or Crew Picks)',
           details:
-            'Order Kamo Nanban Seiro (duck & leek dipping broth), Katsudon, or Curry Nanban Udon.',
+            "Maruya (3-min walk from Airbnb) for soba, udon & donburi. Other recommended spots: Henry's Burger (Daikanyama), Go Go Curry (Kabukicho/Roppongi), Katsu Pulipo, Gonpachi Nishi-Azabu, Sushi Yoshino (Shinjuku), Kobe Biidoro (Hatsudai, 5 PM–midnight), Sakuratei (Harajuku), AFURI Ebisu, Rokurinsha, Roku Nana (rooftop bar, Roppongi).",
           status: 'Planned',
           note: '',
         },
         {
           id: 'd3-b4',
-          time: 'Afternoon',
-          title: 'Eagle Jazz Kissa (Yotsuya)',
+          time: '4:00 PM',
+          title: 'Tokyo Metro Gov Building South Observatory',
           details:
-            'Founded 1967; 4,000+ vinyls. Order coffee and listen in complete silence—no talking over the music.',
+            'Free 45th-floor view (202m) for Mt. Fuji sunset & night lights. Bring passport for security. Optional afternoon wanders: Senso-ji Temple, Kanda Myojin Shrine, Meiji Jingu, Harajuku / Takeshita St.',
           status: 'Planned',
           note: '',
         },
         {
           id: 'd3-b5',
-          time: '4:00 PM',
-          title: 'Tokyo Metro Gov Building South Observatory',
-          details:
-            'Free 45th-floor view (202m) for Mt. Fuji sunset & night lights. Bring passport for security.',
-          status: 'Planned',
-          note: '',
-        },
-        {
-          id: 'd3-b6',
           time: '8:00 PM',
           title: 'Omakase at Aoyama Sushi Umi (2 Michelin Stars)',
           details:
@@ -304,7 +295,7 @@ export const DEFAULT_TRIP_STATE: TripState = {
           note: '',
         },
         {
-          id: 'd3-b7',
+          id: 'd3-b6',
           time: 'Late Night',
           title: 'Karaoke Pasela',
           details: 'Bring 2–3 songs ready + a group closer.',
@@ -316,43 +307,53 @@ export const DEFAULT_TRIP_STATE: TripState = {
     {
       dayNum: 4,
       date: 'Wed, Jan 27',
-      title: 'CrossFit + Tsukiji + Asakusa / Meiji Jingu + Sauna',
-      location: 'Otemachi / Tsukiji / Asakusa / Harajuku',
+      title: 'Palace Run + Tsukiji + Jazz Kissa + Sushi Dinner + Sauna Night',
+      location: 'Chiyoda / Tsukiji / Yotsuya / Shibuya',
       summary:
-        'Morning WOD, Tsukiji seafood breakfast, historic temples, Harajuku street style, and Shibuya Saunas.',
+        'Imperial Palace loop, Tsukiji Outer Market brunch, silent vinyl listening at Eagle Jazz Kissa, afternoon exploring, and last full night in Tokyo.',
       blocks: [
         {
           id: 'd4-b1',
           time: 'Morning',
-          title: 'CrossFit Otemachi Drop-In (Not Booked)',
+          title: '5K / 10K Imperial Palace Loop',
           details:
-            'Bring clean indoor shoes. Backups: CrossFit Roppongi, Minami-Azabu. Alternative: Boulangerie LA SAISON behind Airbnb.',
+            'Ride LUUP electric scooters (~25–30 min, bring gloves!) or take Keio/Toei Shinjuku/Yurakucho train to Sakuradamon Station (~¥300). Run counterclockwise.',
           status: 'Planned',
           note: '',
         },
         {
           id: 'd4-b2',
           time: 'Late Morning',
-          title: 'Tsukiji Outer Market Breakfast',
+          title: 'Tsukiji Outer Market Brunch (Optional)',
           details:
-            'Fresh uni, tuna, tamagoyaki, oysters. Stalls wind down by early afternoon so go right after CrossFit.',
+            'Fresh uni, tuna, tamagoyaki, oysters. Caveat: many shops close on Wednesdays—check the Tsukiji calendar before going. Alternative: Boulangerie La Saison near the Airbnb.',
           status: 'Planned',
           note: '',
         },
         {
           id: 'd4-b3',
-          time: 'Afternoon',
-          title: 'Asakusa (Senso-ji), Meiji Jingu & Harajuku',
+          time: 'Late Morning (11:30 AM+)',
+          title: 'Eagle Jazz Kissa (Yotsuya)',
           details:
-            'Senso-ji & Nakamise street, forested walk at Meiji Jingu, then Takeshita Street crepes & vintage shops.',
+            'Founded 1967; 4,000+ vinyls. Opens at 11:30 AM, cash only. Order coffee and listen in complete silence—no talking over the music.',
           status: 'Planned',
           note: '',
         },
         {
           id: 'd4-b4',
+          time: 'Afternoon',
+          title: 'Explore Tokyo (Flexible)',
+          details:
+            'Options: Tokyo Metro Gov Building South Observatory (4 PM), Senso-ji Temple, Kanda Myojin Shrine, Meiji Jingu, and Harajuku / Takeshita Street.',
+          status: 'Planned',
+          note: '',
+        },
+        {
+          id: 'd4-b5',
           time: 'Night',
-          title: 'Shibuya Saunas & Late-Night Karaoke',
-          details: 'Final Tokyo night wind-down.',
+          title: 'Last Full Night in Tokyo',
+          details:
+            "Choose between Yurakucho Bar Crawl (under the elevated train tracks, cash only), Shibuya Saunas (confirm Jan 27 is a men's day), or Vinyl Listening Bars in Shibuya, plus optional karaoke.",
           status: 'Planned',
           note: '',
         },
@@ -362,9 +363,9 @@ export const DEFAULT_TRIP_STATE: TripState = {
       dayNum: 5,
       date: 'Thu, Jan 28',
       title: 'Tokyo → Sapporo → Niseko Hirafu',
-      location: 'HND → CTS → Kutchan → Hirafu',
+      location: 'HND → CTS → Hirafu',
       summary:
-        'Fly north to Hokkaido, pick up the Nissan Serena van, stock groceries in Kutchan, and check into Hirafu.',
+        'Fly north to Hokkaido, pick up the Nissan Serena van, grab dinner in Sapporo or on the way, and check into Hirafu.',
       blocks: [
         {
           id: 'd5-b1',
@@ -395,10 +396,10 @@ export const DEFAULT_TRIP_STATE: TripState = {
         },
         {
           id: 'd5-b4',
-          time: '8:30 PM',
-          title: 'Kutchan Supermarket Stock-Up & Hirafu Check-in',
+          time: 'Evening / 10:00 PM+',
+          title: 'Dinner in Sapporo & Hirafu Airbnb Check-in',
           details:
-            'Buy groceries/drinks in Kutchan (much cheaper than Hirafu). Check into Hirafu Airbnb (3 PM+ check-in) & izakaya dinner.',
+            'Grab dinner in Sapporo or on the way—skip the grocery stop (supermarkets will likely be closed). Expect to arrive in Hirafu around 10:00 PM or later (check-in is 3 PM+).',
           status: 'Booked',
           note: '',
         },
@@ -410,7 +411,7 @@ export const DEFAULT_TRIP_STATE: TripState = {
       title: 'Niseko United Powder Day 1 + Hirafutei Onsen',
       location: 'Grand Hirafu & Hanazono',
       summary:
-        'First full day chasing Japow on Grand Hirafu & Hanazono, followed by an open-air onsen.',
+        'First full day chasing Japow on Grand Hirafu & Hanazono, followed by Bar Gyu+ and an open-air onsen.',
       blocks: [
         {
           id: 'd6-b1',
@@ -430,6 +431,15 @@ export const DEFAULT_TRIP_STATE: TripState = {
           status: 'Planned',
           note: '',
         },
+        {
+          id: 'd6-b3',
+          time: 'Night',
+          title: 'Bar Gyu+',
+          details:
+            'Famous hidden entrance through a refrigerator door with a big Japanese whisky list.',
+          status: 'Planned',
+          note: '',
+        },
       ],
     },
     {
@@ -438,7 +448,7 @@ export const DEFAULT_TRIP_STATE: TripState = {
       title: 'Niseko United Powder Day 2 (Annupuri & Niseko Village)',
       location: 'Annupuri / Niseko Village / Hirafu',
       summary:
-        'Explore Annupuri backcountry gates and Niseko Village bowls, plus après-ski dinner in Hirafu.',
+        'Explore Annupuri backcountry gates and Niseko Village bowls, followed by Ki Niseko Onsen.',
       blocks: [
         {
           id: 'd7-b1',
@@ -452,9 +462,9 @@ export const DEFAULT_TRIP_STATE: TripState = {
         {
           id: 'd7-b2',
           time: 'Evening',
-          title: 'Hirafu Dinner & Onsen Recovery',
+          title: 'Ki Niseko Onsen',
           details:
-            'Group dinner in Hirafu village and evening soak before the Mt. Yotei tour.',
+            'Upscale hotel onsen in Hirafu, tattoo-friendly. Treat night before the Mt. Yotei tour.',
           status: 'Planned',
           note: '',
         },
