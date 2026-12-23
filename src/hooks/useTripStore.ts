@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback } from 'react';
 import { TripState } from '../types/trip';
 import { DEFAULT_TRIP_STATE } from '../data/defaultTrip';
 
-const STORAGE_KEY = 'japan_2027_group_guide_v1';
+const STORAGE_KEY = 'japan_2027_group_guide_v2';
 
 function loadInitialState(): TripState {
   try {
